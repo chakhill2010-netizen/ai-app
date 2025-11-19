@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Space Object Classifier</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- TensorFlow + Teachable Machine -->
+  <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@2.0.0"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@teachablemachine/image@0.8/dist/teachablemachine-image.min.js"></script>
+</head>
+<body>
+  <div class="app">
+    <h1>🔭 Space Object Identifier</h1>
+
+    <input type="file" id="imageUpload" accept="image/*">
+    <div class="progress-bar"><div class="progress"></div></div>
+
+    <img id="preview" alt="Preview" />
+
+    <button id="classifyBtn">Identify Object</button>
+
+    <div id="result"></div>
+
+    <div id="prediction-bars"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
